@@ -1,0 +1,137 @@
+/* ----------- GERAL ----------- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+  color: #fff;
+  text-align: center;
+}
+
+/* ----------- CONTAINER INICIAL ----------- */
+.container {
+  padding: 20px;
+}
+
+.logo {
+  width: 120px;
+  margin-top: 20px;
+}
+
+.titulo {
+  font-size: 2.5em;
+  margin: 10px 0;
+}
+
+.subtitulo {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* ----------- BOTÕES PRINCIPAIS ----------- */
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.btn {
+  width: 250px;
+  padding: 15px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #ff9800;
+  color: white;
+  transition: transform 0.2s, background 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
+
+/* ----------- HISTÓRICO ----------- */
+#historico {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  width: 80%;
+  margin: auto;
+}
+
+/* ----------- MODAL ----------- */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.conteudo {
+  background: rgb(138, 211, 136);
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  animation: abrir 0.3s ease;
+  color: #333;
+}
+
+@keyframes abrir {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.fechar {
+  float: right;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ----------- ADICIONAR NOVO EXERCÍCIO ----------- */
+.novo-exercicio {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.novo-exercicio input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.novo-exercicio button {
+  background: #1abc9c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.novo-exercicio button:hover {
+  background: #16a085;
+}
+
+
+.creditos {
+font-size: 0.8rem;
+opacity: 0.7;
+margin-top: 30px;
+}

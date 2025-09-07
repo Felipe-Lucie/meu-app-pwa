@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Training</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel = "stylesheet" href = "style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="container">
+    <!-- Logo -->
+    <img src="AppIcons/pngwing.png" alt="Logo do App" class="logo">
+
+    <!-- Título -->
+    <h1 class="titulo">FitPlanner</h1>
+    <p class="subtitulo">Monte e acompanhe seus treinos</p>
+
+    <!-- Botões -->
+    <div class="botoes">
+      <button onclick="abrirTreino('braço')" class="btn">💪 Treino de Braço</button>
+      <button onclick="abrirTreino('perna')" class="btn">🦵 Treino de Perna</button>
+      <button onclick="abrirTreino('cardio')" class="btn">🏃 Treino de Cardio</button>
+      <button onclick="abrirTreino('costas')" class="btn">🏋️ Treino de Costas</button>
+      <button onclick="abrirTreino('ombro')" class="btn">💪 Treino de Ombro</button>
+      <button onclick="abrirTreino('peito')" class="btn">🏋️ Treino de Peito</button>
+    </div>
+
+    <!-- Histórico -->
+    <div id="historico"></div>
+  </div>
+
+  <!-- Modal dos treinos -->
+  <div id="janela" class="modal">
+    <div class="conteudo">
+      <span class="fechar" onclick="fecharTreino()">&times;</span>
+      <h2 id="tituloTreino"></h2>
+      <ul id="listaExercicios"></ul>
+
+      <!-- Formulário para adicionar novo exercício -->
+      <div class="novo-exercicio">
+        <input type="text" id="inputExercicio" placeholder="Digite um novo exercício">
+        <button onclick="adicionarExercicio()">➕ Adicionar</button>
+      </div>
+
+      <button class="concluir" onclick="concluirTreino()">✅ Concluir treino</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <footer class="creditos">
+  <p>Desenvolvido por: Felipe Lucie e João Pedro Martim</p>
+  </footer>
+</body>
+</html>
